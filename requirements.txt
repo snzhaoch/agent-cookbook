@@ -1,0 +1,9 @@
+# Programmatic Tool Calling Demo 依赖
+# 根据你使用的 LLM 提供商，安装对应的包
+
+# OpenAI 兼容的模型（包括 OpenAI、DeepSeek、通义千问等）
+openai>=1.0.0
+
+# Anthropic Claude
+anthropic>=0.30.0
+
